@@ -1,0 +1,20 @@
+# Character Your Website
+
+A simple React/Vite landing page for Character Your.
+
+## Deploy on Vercel
+
+1. Download and unzip this project.
+2. Go to https://vercel.com
+3. Sign up or log in.
+4. Click **Add New Project**.
+5. Upload/import this project.
+6. Click **Deploy**.
+
+## Important before sharing
+
+Change this email in `src/App.jsx`:
+
+orders@characteryour.com
+
+Replace it with your real email address.
